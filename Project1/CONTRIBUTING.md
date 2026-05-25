@@ -15,7 +15,7 @@ By participating in this project, you agree to abide by standard professional co
 1. Fork the repository on GitHub.
 2. Clone your fork locally:
    ```bash
-   git clone https://github.com/your-username/edupath.git
+   git clone https://github.com/your-username/Project1.git
    ```
 3. Install dependencies:
    ```bash

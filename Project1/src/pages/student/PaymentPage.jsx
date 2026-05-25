@@ -68,7 +68,7 @@ export default function PaymentPage() {
     setIsProcessing(true);
     setTimeout(() => {
       setIsProcessing(false);
-      const generatedTxnId = 'EP-TXN-' + Math.random().toString(36).substring(2, 12).toUpperCase();
+      const generatedTxnId = 'P1-TXN-' + Math.random().toString(36).substring(2, 12).toUpperCase();
       setTxnId(generatedTxnId);
       setIsSuccess(true);
     }, 2000);
@@ -85,7 +85,7 @@ export default function PaymentPage() {
       setDownloaded(true);
       const receiptText = `
 =========================================
-          EDUPATH PAYMENT RECEIPT        
+          PROJECT1 PAYMENT RECEIPT        
 =========================================
 Transaction ID: ${txnId}
 Date: ${new Date().toLocaleDateString()}

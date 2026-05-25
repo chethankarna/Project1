@@ -49,8 +49,8 @@ Project1 is a premium, feature-rich K-12 Learning Management System (LMS) design
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/chethankarna/edupath.git
-   cd edupath
+   git clone https://github.com/chethankarna/Project1.git
+   cd Project1
    ```
 
 2. **Install dependencies:**
