@@ -15,6 +15,7 @@ import {
   LogIn,
   Loader,
   AlertCircle,
+  Shield,
 } from 'lucide-react';
 
 export default function LoginPage() {
@@ -70,8 +71,10 @@ export default function LoginPage() {
       setIsLoading(false);
       if (role === 'Student') {
         navigate('/student-dashboard');
-      } else {
+      } else if (role === 'Teacher') {
         navigate('/teacher-dashboard');
+      } else {
+        navigate('/admin-dashboard');
       }
     }, 1500);
   };
@@ -195,30 +198,42 @@ export default function LoginPage() {
           </div>
 
           {/* Role Toggle */}
-          <div className="bg-[#F8F7FF] rounded-xl p-1 grid grid-cols-2 mb-7">
+          <div className="bg-[#F8F7FF] rounded-xl p-1 grid grid-cols-3 mb-7">
             <button
               type="button"
               onClick={() => setRole('Student')}
-              className={`py-[10px] text-sm text-center flex items-center justify-center gap-[6px] transition-all duration-200 hover:scale-105 active:scale-95 border-none cursor-pointer ${
+              className={`py-[10px] text-xs text-center flex items-center justify-center gap-[4px] transition-all duration-200 hover:scale-105 active:scale-95 border-none cursor-pointer ${
                 role === 'Student'
                   ? 'bg-white text-[#4F46E5] font-bold rounded-lg shadow-[0_1px_4px_rgba(0,0,0,0.1)]'
                   : 'bg-transparent text-[#6B7280] font-medium'
               }`}
             >
-              <User size={16} />
+              <User size={14} />
               Student
             </button>
             <button
               type="button"
               onClick={() => setRole('Teacher')}
-              className={`py-[10px] text-sm text-center flex items-center justify-center gap-[6px] transition-all duration-200 hover:scale-105 active:scale-95 border-none cursor-pointer ${
+              className={`py-[10px] text-xs text-center flex items-center justify-center gap-[4px] transition-all duration-200 hover:scale-105 active:scale-95 border-none cursor-pointer ${
                 role === 'Teacher'
                   ? 'bg-white text-[#4F46E5] font-bold rounded-lg shadow-[0_1px_4px_rgba(0,0,0,0.1)]'
                   : 'bg-transparent text-[#6B7280] font-medium'
               }`}
             >
-              <BookOpen size={16} />
+              <BookOpen size={14} />
               Teacher
+            </button>
+            <button
+              type="button"
+              onClick={() => setRole('Admin')}
+              className={`py-[10px] text-xs text-center flex items-center justify-center gap-[4px] transition-all duration-200 hover:scale-105 active:scale-95 border-none cursor-pointer ${
+                role === 'Admin'
+                  ? 'bg-white text-[#4F46E5] font-bold rounded-lg shadow-[0_1px_4px_rgba(0,0,0,0.1)]'
+                  : 'bg-transparent text-[#6B7280] font-medium'
+              }`}
+            >
+              <Shield size={14} />
+              Admin
             </button>
           </div>
 

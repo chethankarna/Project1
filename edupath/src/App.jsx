@@ -24,6 +24,15 @@ import TeacherSettings from './pages/teacher/TeacherSettings';
 
 import PaymentPage from './pages/student/PaymentPage';
 
+import AdminDashboard from './pages/admin/AdminDashboard';
+import AdminAnalytics from './pages/admin/AdminAnalytics';
+import AdminStudents from './pages/admin/AdminStudents';
+import AdminTeachers from './pages/admin/AdminTeachers';
+import AdminPayments from './pages/admin/AdminPayments';
+import AdminContent from './pages/admin/AdminContent';
+import AdminExams from './pages/admin/AdminExams';
+import AdminSettings from './pages/admin/AdminSettings';
+
 export default function App() {
   return (
     <AuthProvider>
@@ -73,9 +82,24 @@ export default function App() {
           <Route path="/teacher-settings"
             element={<TeacherSettings />} />
 
-          {/* Admin and Wildcard fallbacks */}
+          {/* Admin Routes */}
           <Route path="/admin-dashboard"
-            element={<Navigate to="/student-dashboard" replace />} />
+            element={<AdminDashboard />} />
+          <Route path="/admin-analytics"
+            element={<AdminAnalytics />} />
+          <Route path="/admin-students"
+            element={<AdminStudents />} />
+          <Route path="/admin-teachers"
+            element={<AdminTeachers />} />
+          <Route path="/admin-payments"
+            element={<AdminPayments />} />
+          <Route path="/admin-content"
+            element={<AdminContent />} />
+          <Route path="/admin-exams"
+            element={<AdminExams />} />
+          <Route path="/admin-settings"
+            element={<AdminSettings />} />
+
           <Route path="/results"
             element={<Navigate to="/student-dashboard" replace />} />
           <Route path="*"
