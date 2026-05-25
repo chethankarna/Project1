@@ -448,14 +448,14 @@ export default function TeacherDashboard() {
       {/* QUICK ACTIONS ROW */}
       <div className="flex gap-3 mt-6 flex-wrap">
         <button
-          onClick={() => navigate('/question-paper')}
+          onClick={() => navigate('/teacher-question-paper')}
           className="flex items-center gap-2 px-5 py-3 rounded-xl bg-[#4F46E5] text-white text-[13px] font-semibold border-none cursor-pointer hover:bg-[#4338CA] hover:scale-105 active:scale-95 transition-all duration-200 shadow-[0_4px_12px_rgba(79,70,229,0.3)]"
         >
           <FileText size={16} />
           Create Question Paper
         </button>
         <button
-          onClick={() => navigate('/exam-slots')}
+          onClick={() => navigate('/teacher-exam-slots')}
           className="flex items-center gap-2 px-5 py-3 rounded-xl bg-transparent border border-[#4F46E5] text-[#4F46E5] text-[13px] font-semibold cursor-pointer hover:bg-[#4F46E5] hover:text-white hover:scale-105 active:scale-95 transition-all duration-200"
         >
           <Calendar size={16} />
